@@ -1,34 +1,50 @@
 # Features
 
 
-## Spots
+## Spots (Full CRUD)
 
-* Visitors who are not signed in can browse the spots
+* Create - Users can upload spots for hosting
 
-* Logged in users have the option to host on their own spot
+* Read - Users can view other user's spots. Logged in users will have their own your spots page, shows all spots they have uploaded
 
-* all users can view all spots
+* Update - User will be able to update the details of spots they have uploaded 
+
+* Delete - Users can delete spots they've made. 
 
 * Users can navigate to individual spot pages
 
 
 ## Reviews
 
-* Visitors can look at reviews of individual spots
+* Create - Users can post reviews (comments) of spots with ratings
 
-* Logged in users can leave ratings and comments as reviews on individual spots
+* Read - User can see other account's reviews 
 
+* Update - User will be able to update the details of reviews they have uploaded 
 
+* Delete - Users can delete reviews they've made. 
+
+* Users can navigate to individual spot pages
 ## Wishlists
 
-*Logged in users can add spots of interest to a wishlist where they have easy access to them in the future
+* Create - Users can create wishlists and add spots to them to keep track of their favorite spots
+
+* Read - Users can view their wishlists
+
+* Update - User will be able to update the details of their wishlist
+
+* Delete - Users can spots from wishlists and wishlists themselves
+
+
 
 ## Bookings
 
-* logged in users will be able to make bookings for trips they are planning in the future
+* Create - Users can make bookings
 
-## Search 
+* Read - Users can view their future bookings and their past bookings
 
-* Visitors will be able to search the spots based on keywords in the search bar
+* Delete - Users can delete bookings they've made.
+
+
 
 
