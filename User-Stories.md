@@ -39,15 +39,80 @@
 
 ## Spots
 
-* As a user, I can view all potential spots for trips I'd like to take. Each spot will have a name, photos, a brief description, price, and location that I could use to make a decision on where to travel to. As an authorized user, I could upload my own spot for other users to view and potentially book for their trip. 
+### Create 
+ * As a user I want to be able to add spots
+ * There will be a button on the nav bar and when I click it a form will be displayed so I submit my data
+ * There will be error validation for invalid data
+
+### Read - 
+ * As a user I want to be able to view all the spots I've posted either on my profile page
+ * As a logged in user, I can also all of the spots from other users that have been uploaded on the main page
+
+### Update - 
+ * As a user, I want to be able to edit all of the Spots I have posted.
+ * There will be a button that when clicked, will display a form populated with the previous data.
+  * There will be error validation for invalid data
+  
+
+### Delete - 
+ * As a user I want to be able to delete spots that only I have made
+ * This will be done so through a button that, when clicked, will delete the spot.
+
+
 
 ## Reviews
+### Create 
+* As a user, I want to be able to leave reviews for spots 
+* There will be a textfield to type out a review and a star rating system for the numeric review.
+* There will be error validation for invalid data
 
-* As a user, I can leave reviews on each spot to share my experience after staying at a spot. This way I could let any other potential customers know what to expect or give people a heads up on a bad experience. 
+### Read - 
+* As a logged in user, I want to be able to see all the reviews for a spot
+* On a specific spot page I want to see all other reviews
+* On a specific spot page, I want to see my star reviews
 
-## Wishlist
+### Update - 
+* As a user I want to be able to edit reviews that I have posted
+* I would like to have a button that, when clicked, will display a form populated with my old comment
+* * There will be error validation for invalid data 
 
-* As a user, I can click a small heart shaped button to add certain spots I like to a wishlist so I can keep track of them for future bookings. 
+### Delete - 
+
+* As a user I want to be able to delete Reviews I have made
+* This will be done so through a button that, that when clicked, will delete the review.
+
+
+## Bookings
+ 
+### Create 
+* As a logged in user, I want to be able to create bookings.
+*  This will be done so through a button that, that when clicked, will display a form to create a booking
+* There will be error validation for invalid data 
+
+### Read - 
+* As a logged in user, I want to see all the bookings I have
+*  On my bookings page I want to see all my upcoming and past bookings.
+
+### Delete - As a logged in user, I want to be able to delete bookings I have made
+*  This will be done so through a button that, that when clicked, will delete the booking from the bookings page. 
+
+## Wishlist - 
+
+### Create -
+* As a user I want to be able to add spots to a wishlist.
+ *  This will be done so through a button that, that when clicked, will display a form to create a wishlist and add the spot to it
+
+### Read -
+* As a user I want to be able to see all of the wishlists I have made
+
+### Update 
+* As a user I want to be able to change the name of the wishlist
+
+### Delete -
+* As a user I want to be able to delete the wishlist without affecting any of the spots.
+* This will be done so through a button that, that when clicked, will delete the wishlists
+
 
 ## Search 
+
 * As as user, I can enter keywords and filter spots by search parameters. 
