@@ -41,17 +41,17 @@ Welcome to the LairBnB wiki!
 
 
 
-##Spots
+## Spots
 
 * As a user, I can view all potential spots for trips I'd like to take. Each spot will have a name, photos, a brief description, price, and location that I could use to make a decision on where to travel to. As an authorized user, I could upload my own spot for other users to view and potentially book for their trip. 
 
-##Reviews
+## Reviews
 
 * As a user, I can leave reviews on each spot to share my experience after staying at a spot. This way I could let any other potential customers know what to expect or give people a heads up on a bad experience. 
 
-##Wishlist
+## Wishlist
 
-*As a user, I can click a small heart shaped button to add certain spots I like to a wishlist so I can keep track of them for future bookings. 
+* As a user, I can click a small heart shaped button to add certain spots I like to a wishlist so I can keep track of them for future bookings. 
 
 ##Search 
-*As as user, I can enter keywords and filter spots by search parameters. 
+* As as user, I can enter keywords and filter spots by search parameters. 
