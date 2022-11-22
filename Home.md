@@ -53,5 +53,5 @@ Welcome to the LairBnB wiki!
 
 * As a user, I can click a small heart shaped button to add certain spots I like to a wishlist so I can keep track of them for future bookings. 
 
-##Search 
+## Search 
 * As as user, I can enter keywords and filter spots by search parameters. 
